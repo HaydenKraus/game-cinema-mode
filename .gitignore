@@ -1,0 +1,9 @@
+# Local runtime files and private research notes
+/logs/
+/state/
+/partner/
+/GameCinema.exe
+/README-USE.md
+*.bak
+*.tmp
+_gui_body.ps1
